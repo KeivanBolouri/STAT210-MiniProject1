@@ -19,7 +19,7 @@ Run `Rscript STAT210_MiniProject1.R` from the repository directory. The CSV cont
 
 Pages 2–4 present the simulation, pages 5–7 derive the estimators and compare the theoretical and empirical results, and pages 8–10 give the R code.
 
-![Project 1, page 1](report/page-01.png)
+![Project 1, page 1](report/cover-centered.png)
 
 ![Project 1, page 2](report/page-02.png)
 
